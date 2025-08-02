@@ -1,0 +1,35 @@
+{
+  "name": "thread-vault",
+  "version": "0.1.0",
+  "description": "ChatGPT conversation history auto-save tool",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "poc": "node src/phase0_poc.js",
+    "test-convert": "node src/test_conversion.js",
+    "mock-server": "node src/mock_server.js",
+    "scrape": "node src/chatgpt_scraper.js",
+    "scrape-gui": "node src/chatgpt_scraper.js --no-headless"
+  },
+  "bin": {
+    "thread-vault": "./src/index.js"
+  },
+  "keywords": [
+    "chatgpt",
+    "puppeteer",
+    "markdown",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "commander": "^11.0.0",
+    "dotenv": "^16.3.1",
+    "puppeteer": "^23.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
